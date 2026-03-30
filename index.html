@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abdul – Creative Web Developer</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Font Awesome Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+
+  <!-- Portfolio Stylesheet -->
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════
+       NAVIGATION
+  ══════════════════════════════════════════ -->
+  <nav id="navbar">
+    <div class="nav-logo">Abdul Adeep</div>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact" class="nav-cta">Hire Me</a></li>
+    </ul>
+
+    <div class="nav-toggle" id="navToggle">
+      <i class="fas fa-bars"></i>
+    </div>
+  </nav>
+
+
+  <!-- ══════════════════════════════════════════
+       HERO
+  ══════════════════════════════════════════ -->
+  <section id="hero">
+
+    <!-- Background glows -->
+    <div class="hero-bg-glow glow-1"></div>
+    <div class="hero-bg-glow glow-2"></div>
+    <div class="hero-bg-glow glow-3"></div>
+
+    <!-- Left: text content -->
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span></span> Available for freelance projects
+      </div>
+
+      <h1 class="hero-title">
+        Hi, I'm <span class="name">Abdul</span><br />
+        Creative Web Developer
+      </h1>
+
+      <p class="hero-tagline">
+        I build modern, animated, and user-friendly websites that captivate
+        audiences and drive results.
+      </p>
+
+      <p class="hero-sub">
+        <i class="fas fa-database"></i>
+        Also skilled in Python &amp; SQL for data-driven solutions
+      </p>
+
+      <div class="hero-actions">
+        <a href="#projects" class="btn-primary">
+          <span>View Work</span>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="#contact" class="btn-outline">
+          <i class="fab fa-whatsapp"></i> Hire Me
+        </a>
+      </div>
+    </div>
+
+    <!-- Right: animated orb -->
+    <div class="hero-visual">
+      <div class="hero-orb">
+        <div class="orb-ring"></div>
+        <div class="orb-ring">
+          <div class="orb-dot orb-dot-2"></div>
+        </div>
+        <div class="orb-ring">
+          <div class="orb-dot orb-dot-3"></div>
+        </div>
+        <div class="orb-dot"></div>
+
+        <div class="orb-center">
+          <div class="orb-icon">⚡</div>
+          <div class="orb-label">Full-Stack Dev</div>
+          <div class="orb-sub">Web · Python · SQL</div>
+        </div>
+      </div>
+
+      <!-- Floating skill tags -->
+      <div class="floating-tag ft-1"><i class="fab fa-js"></i> JavaScript</div>
+      <div class="floating-tag ft-2"><i class="fas fa-palette"></i> UI/UX</div>
+      <div class="floating-tag ft-3"><i class="fab fa-python"></i> Python</div>
+      <div class="floating-tag ft-4"><i class="fas fa-database"></i> SQL</div>
+    </div>
+
+  </section>
+
+
+  <!-- ══════════════════════════════════════════
+       ABOUT
+  ══════════════════════════════════════════ -->
+  <section id="about">
+
+    <!-- Left: bio -->
+    <div class="about-left reveal-left">
+      <div class="section-tag">About Me</div>
+      <h2 class="section-title">
+        Turning Ideas Into <span>Digital Reality</span>
+      </h2>
+      <div class="section-line"></div>
+
+      <p class="about-text">
+        I'm a passionate freelance web developer who specialises in creating
+        visually stunning, high-performance websites. With a strong foundation
+        in frontend technologies, I craft experiences that are both beautiful
+        and functional.
+      </p>
+      <p class="about-text">
+        I've helped multiple businesses — from tailoring shops to furniture
+        showrooms — establish their online presence with modern, responsive
+        websites that convert visitors into clients.
+      </p>
+      <p class="about-text">
+        Beyond the visual layer, I bring practical knowledge of Python scripting
+        and SQL to handle data-driven requirements, giving clients a complete
+        solution from design to basic backend logic.
+      </p>
+
+      <div class="about-highlights">
+        <div class="highlight-item"><i class="fas fa-check-circle"></i> Frontend Expert</div>
+        <div class="highlight-item"><i class="fas fa-check-circle"></i> Responsive Design</div>
+        <div class="highlight-item"><i class="fas fa-check-circle"></i> GSAP Animations</div>
+        <div class="highlight-item"><i class="fas fa-check-circle"></i> Python & SQL</div>
+        <div class="highlight-item"><i class="fas fa-check-circle"></i> Client Websites</div>
+        <div class="highlight-item"><i class="fas fa-check-circle"></i> Fast Delivery</div>
+      </div>
+    </div>
+
+    <!-- Right: stat cards -->
+    <div class="about-right reveal-right">
+      <div class="stat-card">
+        <div class="stat-icon"><i class="fas fa-briefcase"></i></div>
+        <div class="stat-num">3+</div>
+        <div class="stat-label">Freelance Projects</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon"><i class="fas fa-smile"></i></div>
+        <div class="stat-num">100%</div>
+        <div class="stat-label">Client Satisfaction</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon"><i class="fas fa-code"></i></div>
+        <div class="stat-num">5+</div>
+        <div class="stat-label">Technologies</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon"><i class="fas fa-rocket"></i></div>
+        <div class="stat-num">Fast</div>
+        <div class="stat-label">Delivery & Support</div>
+      </div>
+      <div class="stat-card wide">
+        <div class="stat-icon"><i class="fas fa-star"></i></div>
+        <div class="stat-num">Open</div>
+        <div class="stat-label">For New Projects — Let's Build Together</div>
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- ══════════════════════════════════════════
+       SKILLS
+  ══════════════════════════════════════════ -->
+  <section id="skills">
+
+    <div style="text-align:center">
+      <div class="section-tag" style="justify-content:center">My Expertise</div>
+      <h2 class="section-title reveal">My <span>Technical Skills</span></h2>
+      <div class="section-line reveal" style="margin:0 auto 1rem"></div>
+      <p class="skills-intro reveal" style="margin:0 auto 3rem; text-align:center">
+        Crafting digital experiences with a diverse and growing technical toolkit.
+      </p>
+    </div>
+
+    <div class="skills-grid">
+
+      <!-- Frontend -->
+      <div class="skill-category frontend reveal">
+        <div class="cat-header">
+          <div class="cat-icon"><i class="fas fa-code"></i></div>
+          <div>
+            <div class="cat-title">Frontend Development</div>
+            <div class="cat-count">5 core skills</div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name"><i class="fab fa-html5"></i> HTML5</span>
+          <div class="skill-bar-wrap"><div class="skill-bar" style="width:90%"></div></div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name"><i class="fab fa-css3-alt"></i> CSS3 / Sass</span>
+          <div class="skill-bar-wrap"><div class="skill-bar" style="width:88%"></div></div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name"><i class="fab fa-js-square"></i> JavaScript</span>
+          <div class="skill-bar-wrap"><div class="skill-bar" style="width:80%"></div></div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name"><i class="fas fa-mobile-alt"></i> Responsive Design</span>
+          <div class="skill-bar-wrap"><div class="skill-bar" style="width:92%"></div></div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name"><i class="fas fa-magic"></i> GSAP Animations</span>
+          <div class="skill-bar-wrap"><div class="skill-bar" style="width:75%"></div></div>
+        </div>
+      </div>
+
+      <!-- Python -->
+      <div class="skill-category python reveal" style="transition-delay:.1s">
+        <div class="cat-header">
+          <div class="cat-icon"><i class="fab fa-python"></i></div>
+          <div>
+            <div class="cat-title">Python Programming</div>
+            <div class="cat-count">3 core areas</div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name"><i class="fas fa-terminal"></i> Python Basics</span>
+          <div class="skill-bar-wrap"><div class="skill-bar" style="width:65%"></div></div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name"><i class="fas fa-file-code"></i> Scripting & Automation</span>
+          <div class="skill-bar-wrap"><div class="skill-bar" style="width:60%"></div></div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name"><i class="fas fa-brain"></i> Logic Building</span>
+          <div class="skill-bar-wrap"><div class="skill-bar" style="width:70%"></div></div>
+        </div>
+      </div>
+
+      <!-- SQL -->
+      <div class="skill-category database reveal" style="transition-delay:.2s">
+        <div class="cat-header">
+          <div class="cat-icon"><i class="fas fa-database"></i></div>
+          <div>
+            <div class="cat-title">Database — SQL</div>
+            <div class="cat-count">2 core areas</div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name"><i class="fas fa-table"></i> SQL Queries</span>
+          <div class="skill-bar-wrap"><div class="skill-bar" style="width:65%"></div></div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name"><i class="fas fa-filter"></i> Data Handling</span>
+          <div class="skill-bar-wrap"><div class="skill-bar" style="width:60%"></div></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════
+       PROJECTS
+  ══════════════════════════════════════════ -->
+  <section id="projects">
+
+    <div class="section-tag reveal">Portfolio</div>
+    <h2 class="section-title reveal">Featured <span>Projects</span></h2>
+    <div class="section-line reveal"></div>
+
+    <div class="projects-grid">
+
+      <!-- Tailoring Shop -->
+      <div class="project-card reveal">
+        <div class="project-thumb">
+          <div class="thumb-visual thumb-tailor">
+            <div class="tailor-pattern"></div>
+            <div class="tailor-icon">🧵</div>
+            <div class="thumb-label">Tailoring Shop</div>
+          </div>
+          <div class="thumb-overlay">
+            <div class="overlay-text">
+              ✂️ Tailoring Shop<br />
+              <small style="font-size:.75rem;font-weight:400;opacity:.8">Custom clothing &amp; alterations</small>
+            </div>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-header">
+            <div class="project-title">Tailoring Shop Website</div>
+            <span class="project-badge">Freelance</span>
+          </div>
+          <p class="project-desc">
+            A professional website for a tailoring business featuring service
+            listings, portfolio gallery, pricing table, and a booking inquiry
+            form — all in a clean, elegant layout.
+          </p>
+          <div class="project-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Responsive</span>
+          </div>
+          <div class="project-btns">
+            <a href="#" class="btn-sm btn-sm-primary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            <a href="#" class="btn-sm btn-sm-outline"><i class="fab fa-github"></i> View Code</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hardware Shop -->
+      <div class="project-card reveal" style="transition-delay:.1s">
+        <div class="project-thumb">
+          <div class="thumb-visual thumb-hardware">
+            <div class="hw-grid">
+              <div class="hw-item">🔧</div>
+              <div class="hw-item">🔩</div>
+              <div class="hw-item">🪛</div>
+              <div class="hw-item">🔨</div>
+              <div class="hw-item" style="background:rgba(6,182,212,.15);border-color:rgba(6,182,212,.3)">🪚</div>
+              <div class="hw-item">⚙️</div>
+            </div>
+            <div class="thumb-label">Hardware Shop</div>
+          </div>
+          <div class="thumb-overlay">
+            <div class="overlay-text">
+              🔧 Hardware Shop<br />
+              <small style="font-size:.75rem;font-weight:400;opacity:.8">Tools &amp; equipment catalogue</small>
+            </div>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-header">
+            <div class="project-title">Hardware Shop Website</div>
+            <span class="project-badge">Freelance</span>
+          </div>
+          <p class="project-desc">
+            A product catalogue website for a hardware store with categorised
+            product listings, search functionality, contact integration, and a
+            fully responsive mobile-first design.
+          </p>
+          <div class="project-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Grid Layout</span>
+          </div>
+          <div class="project-btns">
+            <a href="#" class="btn-sm btn-sm-primary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            <a href="#" class="btn-sm btn-sm-outline"><i class="fab fa-github"></i> View Code</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Furniture Showroom -->
+      <div class="project-card reveal" style="transition-delay:.2s">
+        <div class="project-thumb">
+          <div class="thumb-visual thumb-furniture">
+            <div class="furn-room">
+              <div class="furn-sofa">🛋️</div>
+              <div class="furn-table">🪑</div>
+              <div class="furn-items"><span>🛏️</span><span>🪞</span><span>🚿</span></div>
+            </div>
+            <div class="thumb-label">Furniture Showroom</div>
+          </div>
+          <div class="thumb-overlay">
+            <div class="overlay-text">
+              🛋️ Furniture Showroom<br />
+              <small style="font-size:.75rem;font-weight:400;opacity:.8">Premium interior solutions</small>
+            </div>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-header">
+            <div class="project-title">Furniture Showroom Website</div>
+            <span class="project-badge freelance">⭐ Featured</span>
+          </div>
+          <p class="project-desc">
+            A premium furniture showroom website with categorised collections
+            (sofa, chair, table, bed), WhatsApp inquiry integration, smooth
+            scroll animations, and an elegant dark luxury aesthetic.
+          </p>
+          <div class="project-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">WhatsApp API</span>
+            <span class="tag">GSAP</span>
+          </div>
+          <div class="project-btns">
+            <a href="#" class="btn-sm btn-sm-primary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            <a href="#" class="btn-sm btn-sm-outline"><i class="fab fa-github"></i> View Code</a>
+            <a href="https://wa.me/1234567890" class="btn-sm btn-sm-wa" target="_blank"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════
+       SERVICES
+  ══════════════════════════════════════════ -->
+  <section id="services">
+
+    <div style="text-align:center;margin-bottom:3rem">
+      <div class="section-tag reveal" style="justify-content:center">What I Offer</div>
+      <h2 class="section-title reveal">My <span>Services</span></h2>
+      <div class="section-line reveal" style="margin:0 auto"></div>
+    </div>
+
+    <div class="services-grid">
+
+      <div class="service-card s1 reveal">
+        <div class="svc-icon"><i class="fas fa-paint-brush"></i></div>
+        <div class="svc-title">Website Design</div>
+        <p class="svc-desc">Custom, visually stunning designs tailored to your brand identity — modern, clean, and memorable.</p>
+      </div>
+
+      <div class="service-card s2 reveal" style="transition-delay:.08s">
+        <div class="svc-icon"><i class="fas fa-code"></i></div>
+        <div class="svc-title">Frontend Development</div>
+        <p class="svc-desc">Pixel-perfect HTML, CSS and JavaScript development with clean, well-structured, maintainable code.</p>
+      </div>
+
+      <div class="service-card s3 reveal" style="transition-delay:.16s">
+        <div class="svc-icon"><i class="fas fa-magic"></i></div>
+        <div class="svc-title">UI Animations (GSAP)</div>
+        <p class="svc-desc">Smooth, professional animations that bring your website to life and create unforgettable user experiences.</p>
+      </div>
+
+      <div class="service-card s4 reveal" style="transition-delay:.24s">
+        <div class="svc-icon"><i class="fas fa-mobile-alt"></i></div>
+        <div class="svc-title">Responsive Development</div>
+        <p class="svc-desc">Fully responsive websites that look and work flawlessly on every screen — mobile, tablet, and desktop.</p>
+      </div>
+
+      <div class="service-card s5 reveal" style="transition-delay:.32s">
+        <div class="svc-icon"><i class="fas fa-database"></i></div>
+        <div class="svc-title">Data Handling (Python &amp; SQL)</div>
+        <p class="svc-desc">Basic backend logic, scripting, and SQL database queries to support data-driven website features.</p>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════
+       CONTACT
+  ══════════════════════════════════════════ -->
+  <section id="contact">
+
+    <div class="section-tag reveal">Get In Touch</div>
+    <h2 class="section-title reveal">Let's <span>Work Together</span></h2>
+    <div class="section-line reveal"></div>
+
+    <div class="contact-grid">
+
+      <!-- Left: info -->
+      <div class="reveal-left">
+        <p class="contact-intro">
+          Have a project in mind? I'd love to hear about it. Send me a message
+          or reach out directly via WhatsApp for a quick response.
+        </p>
+
+        <div class="contact-item">
+          <div class="ci-icon ind"><i class="fas fa-envelope"></i></div>
+          <div>
+            <div class="ci-label">Email</div>
+            <div class="ci-val"><a href="mailto:abdul@example.com">abduladeepjob@gmail.com</a></div>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="ci-icon cyn"><i class="fas fa-phone"></i></div>
+          <div>
+            <div class="ci-label">Phone</div>
+            <div class="ci-val"><a href="tel:+1234567890">8098007290</a></div>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="ci-icon wa"><i class="fab fa-whatsapp"></i></div>
+          <div>
+            <div class="ci-label">WhatsApp</div>
+            <div class="ci-val"><a href="https://wa.me/1234567890">Chat on WhatsApp</a></div>
+          </div>
+        </div>
+
+        <a
+          href="https://wa.me/1234567890?text=Hi%20Abdul,%20I'm%20interested%20in%20hiring%20you%20for%20a%20project!"
+          class="btn-whatsapp"
+          target="_blank"
+        >
+          <i class="fab fa-whatsapp" style="font-size:1.2rem"></i>
+          Message on WhatsApp
+        </a>
+      </div>
+
+      <!-- Right: form -->
+      <div class="reveal-right">
+        <div class="contact-form">
+          <div class="form-title">Send a Message</div>
+
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" id="fname" placeholder="Your Name" />
+          </div>
+
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" id="femail" placeholder="Your@example.com" />
+          </div>
+
+          <div class="form-group">
+            <label>Message</label>
+            <textarea id="fmsg" placeholder="Tell me about your project..."></textarea>
+          </div>
+
+          <button class="btn-submit" onclick="submitForm()">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════ -->
+  <footer>
+    <div class="footer-brand">Abdul Adeep A.J</div>
+    <div class="footer-copy">© 2025 Abdul. Built with passion &amp; precision.</div>
+    <div class="footer-social">
+      <a href="#" class="social-btn" title="GitHub"><i class="fab fa-github"></i></a>
+      <a href="#" class="social-btn" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      <a
+        href="https://wa.me/8098007290"
+        class="social-btn"
+        title="WhatsApp"
+        style="border-color:rgba(37,211,102,.3);color:#25d366"
+      ><i class="fab fa-whatsapp"></i></a>
+    </div>
+  </footer>
+
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast">
+    <i class="fas fa-check-circle"></i>
+    <span id="toastMsg">Message sent!</span>
+  </div>
+
+  <!-- Portfolio Script -->
+  <script src="index.js"></script>
+
+</body>
+</html>
